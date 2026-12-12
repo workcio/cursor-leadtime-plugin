@@ -29,6 +29,13 @@ Prefer the bundled Leadtime MCP server for real workspace data. Do not tell the 
 
 If the user asks for Leadtime data and MCP is not authenticated, tell them to reinstall or upgrade the Leadtime plugin and approve the Leadtime browser OAuth flow. If the agent still does not start the OAuth flow, the fallback is adding the Leadtime MCP server manually with OAuth, but that is a troubleshooting path rather than the default plugin experience.
 
+One OAuth connection can cover several workspaces: on the Leadtime consent page the user can select one account in each workspace they want (for example their accounts at two companies). Call `leadtime-list-accounts` to see what the connection covers. When it lists more than one workspace:
+
+- Pass `workspace` with the listed value on every `list-actions`, `action-details`, `execute-action` and `leadtime-get-urls` call. Nothing is remembered between calls.
+- Each call acts only as the user's account in that workspace, with its permissions, and is recorded under that account.
+- Use the workspace the user named. When it is unclear, ask before acting. Never carry IDs, task numbers or links from one workspace into another.
+- To add or remove a workspace, the user connects Leadtime again and changes the selection.
+
 For MCP/API work, use this sequence:
 
 1. Discover focused actions/tools when needed.
