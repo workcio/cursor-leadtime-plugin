@@ -5,6 +5,8 @@ description: Find, read, create, and maintain durable Leadtime project documenta
 
 # Project Documentation
 
+Before accessing workspace data, read the [Leadtime skill](../leadtime/SKILL.md) and follow its connection and workspace selection rules on every call.
+
 Use the bundled Leadtime MCP tools. Discover exact operations with
 `list-actions`. Read each contract with `action-details` before execution.
 

@@ -11,7 +11,7 @@ Keep the interaction friendly and practical. Work one step at a time and split l
 
 ## Connection Requirement
 
-Work through the **Leadtime MCP connector** from the Leadtime plugin with OAuth. If access is missing, ask the user to install or update the plugin and approve OAuth. Do not ask for a personal access token unless the user is explicitly building an external Public API integration.
+Before accessing workspace data, read the [Leadtime skill](../leadtime/SKILL.md) and follow its connection and workspace selection rules on every call.
 
 ## What The Coach Handles
 

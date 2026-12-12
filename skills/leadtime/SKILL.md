@@ -27,7 +27,9 @@ Permissions are per user/role — never assume admin access.
 
 Prefer the bundled Leadtime MCP server for real workspace data. Do not tell the user to create a personal access token for normal in-product work; use the plugin MCP OAuth connection instead. Ask for an API key only when the user wants to build scripts, automations, or third-party integrations outside the agent.
 
-If the user asks for Leadtime data and MCP is not authenticated, tell them to reinstall or upgrade the Leadtime plugin and approve the Leadtime browser OAuth flow. If the agent still does not start the OAuth flow, the fallback is adding the Leadtime MCP server manually with OAuth, but that is a troubleshooting path rather than the default plugin experience.
+If the existing Leadtime connection is signed out or expired, ask the user to reconnect it in their client and approve browser OAuth. If the required workspace is missing, reconnect and include it alongside any workspaces they want to keep. Verify the account with `leadtime-list-accounts` before retrying the blocked lookup.
+
+If no connection exists, suggest installing the Leadtime plugin and authorizing it. If the plugin cannot start OAuth, offer manual MCP setup with `https://leadtime.app/api/mcp` and OAuth. Avoid duplicate connections.
 
 One OAuth connection can cover several workspaces: on the Leadtime consent page the user can select one account in each workspace they want (for example their accounts at two companies). Call `leadtime-list-accounts` to see what the connection covers. When it lists more than one workspace:
 

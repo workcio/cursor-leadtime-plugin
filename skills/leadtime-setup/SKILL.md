@@ -11,7 +11,7 @@ Audience: customers onboarding themselves in their personal agent. Keep language
 
 ## Connection Requirement
 
-This skill works through the **Leadtime MCP connector** from the Leadtime plugin with OAuth. If data access fails because MCP is not connected, ask the user to install or update the Leadtime plugin and approve the browser OAuth flow. Do not ask for a personal access token; tokens are only for external Public API integrations.
+Before accessing workspace data, read the [Leadtime skill](../leadtime/SKILL.md) and follow its connection and workspace selection rules on every call.
 
 ## Source Of Truth
 
