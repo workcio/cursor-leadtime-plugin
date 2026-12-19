@@ -25,15 +25,15 @@ https://github.com/workcio/cursor-leadtime-plugin
 ## Development
 
 ```bash
-npx nx lint cursor-leadtime-plugin
-npx nx build cursor-leadtime-plugin
-CURSOR_PLUGIN_SYNC_DRY_RUN=true npx nx run cursor-leadtime-plugin:integration-sync
+pnpm nx lint cursor-leadtime-plugin
+pnpm nx build cursor-leadtime-plugin
+CURSOR_PLUGIN_SYNC_DRY_RUN=true pnpm nx run cursor-leadtime-plugin:integration-sync
 ```
 
 Deploy workflows run:
 
 ```bash
-npx nx affected --target=integration-sync
+pnpm nx affected --target=integration-sync
 ```
 
 so this public repository is synced only when this integration package is affected.
