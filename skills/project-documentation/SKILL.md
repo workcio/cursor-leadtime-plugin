@@ -17,6 +17,9 @@ Use the bundled Leadtime MCP tools. Discover exact operations with
 2. Read the compact tree when you know the project but not the page.
 3. Search inside one project when you know the topic. Use the returned path,
    excerpt, tags, ETag, and generation to select the page.
+   Search is literal and matches parts of words. When nothing matches, search
+   again with one word, a shorter word part, a synonym, or the other language
+   before you conclude that no page exists.
 
 Do not list or read every page body to find one topic.
 
